@@ -1,0 +1,7 @@
+{
+    "manual_vehicle_count": 34,
+    "ai_vehicle_count": 33,
+    "true_positives": 12,
+    "false_positives": 0,
+    "false_negatives": 6
+}
