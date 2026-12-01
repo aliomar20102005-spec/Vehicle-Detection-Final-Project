@@ -83,3 +83,7 @@ The project demonstrates how AI can automate vehicle
 detection, tracking, and counting. Although the system
 achieved strong counting agreement and processing speed
 on the initial video, detection recall requires improvement.
+
+## Demo Video
+
+[Watch the Vehicle Detection and Counting Demo](https://drive.google.com/file/d/1ZXfv4IdSd9bAOnxg6Spjuxuf2NjCnDMT/view?usp=sharing)
