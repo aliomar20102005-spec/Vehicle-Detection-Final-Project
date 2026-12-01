@@ -1,0 +1,5 @@
+Metric,Target,Actual Result,Status
+Vehicle Counting Accuracy (%),85,97.53086419753086,Met
+Detection Precision (%),85,100.0,Met
+Detection Recall (%),80,43.66,Not Met
+Processing Speed (FPS),10,36.86,Met
